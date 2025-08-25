@@ -1,0 +1,21 @@
+{
+  "name": "the-elevator-v2",
+  "version": "1.0.0",
+  "description": "A casino-style Limbo game with an elevator theme. Players bet on a target multiplier for a chance to win. This is a simulation and does not involve real money.",
+  "main": "index.js",
+  "scripts": {
+    "start": "esbuild index.tsx --bundle --outfile=dist/bundle.js --sourcemap --servedir=. --port=8000",
+    "build": "esbuild index.tsx --bundle --outfile=dist/bundle.js --minify",
+    "build:math": "python run.py"
+  },
+  "dependencies": {
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.3",
+    "@types/react-dom": "^18.3.0",
+    "esbuild": "^0.23.0",
+    "typescript": "^5.5.3"
+  }
+}

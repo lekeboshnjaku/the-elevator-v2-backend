@@ -1,0 +1,4 @@
+# This file lists the Python packages required by this project.
+# You can install all dependencies by running: pip install -r requirements.txt
+
+git+https://github.com/StakeEngine/math-sdk.git
