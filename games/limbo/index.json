@@ -1,0 +1,24 @@
+{
+  "name": "Limbo",
+  "version": "1.0.0",
+  "houseEdge": 0.01,
+  "targets": {
+    "min": 1.01,
+    "max": 1000000
+  },
+  "formulas": {
+    "payout": {
+      "expression": "bet * target",
+      "description": "Payout is the bet amount multiplied by the chosen target multiplier on a win."
+    },
+    "winProbability": {
+      "expression": "(1 - houseEdge) / target",
+      "description": "The probability of the result multiplier being greater than or equal to the target."
+    }
+  },
+  "rng": {
+    "type": "HMAC_SHA256_52_BITS",
+    "description": "The result is determined by taking the first 52 bits of an HMAC-SHA256 hash derived from the server seed, client seed, and nonce."
+  },
+  "rtp": 0.99
+}
